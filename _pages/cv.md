@@ -12,7 +12,7 @@ Below is a more academic version of my CV.
 
 Education
 ======
-* Ph.D in Mathematics, Michigan State University, 2023
+* Ph.D. in Mathematics, Michigan State University, 2023
 * Bachelors in Physics/Applied Mathematics/Economics, Missouri S&T, 2018
 
 Academic Work Experience
@@ -39,25 +39,26 @@ Talks
   
 Industry Work Experience
 ======
-* 2023-Present: Insurance Data Science Associate
-  * Global Atlantic Financial Group, Insurance Data Science
-  * Duties include: Training large scale surrender models to update yearly assumptions, maintaining and automating monthly reporting pipelines.
+* 2023-Present: ML Engineer and Data Scientist (Associate, Insurance Data Science)
+  * KKR (Global Atlantic Financial Group)
+  * Duties include: Building predictive models of policyholder behavior and the infrastructure behind them, including distributed model training in PySpark, an internal ML platform on AWS, and human-in-the-loop modeling tools used in underwriting.
 
-* Sunmmer 2023: Risk Data Analytics Intern
+* Summer 2023: Risk Data Analytics Intern
   * Global Atlantic Financial Group, Risk Data Analytics
   * Duties included: Training surrender models for variable annuity blocks and automating monthly reporting pipelines.
 
 * Summer 2022: Data Science Intern
   * Amazon, B2B Payments 
-  * Duties included: Created scalable B2B fraud model in the amazon fraud detection pipeline. Saved $20mm in fraud losses.
+  * Duties included: Built a B2B payment fraud model for Amazon's fraud detection pipeline, projected to reduce fraud losses by about $20M per year.
  
 Skills
 ======
+* Python
+  * NumPy, Pandas, Scikit-learn, PyTorch, PySpark
 * C++
   * OpenMP, MPI
-* Python
-  * NumPy, Pandas, Sk-learn, PyTorch
-* MATLAB
+* SQL, Scala, MATLAB
+* AWS (EMR, S3), Spark
 * LaTeX
   
 Teaching
