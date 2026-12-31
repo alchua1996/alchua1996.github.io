@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Albert's Website"
 title_separator          : "-"
 name                     : &name "Albert Chua"
-description              : &description "Website of a part-time academic. Always open to opportunities."
+description              : &description "Research website of Albert Chua, mathematician and ML engineer."
 url                      : https://alchua1996.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "alchua1996/alchua1996.github.io"
@@ -24,7 +24,7 @@ author:
   avatar           : "profile.png"
   name             : "Albert Chua"
   pronouns         : # example: "she/her"  
-  bio              : "Mathematics PhD, Michigan State University"
+  bio              : "ML Engineer & Data Scientist at KKR. Ph.D. in Mathematics, Michigan State University."
   location         : "USA"
   #employer         : 
   uri              : # URL
@@ -57,7 +57,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "alchua1996"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
